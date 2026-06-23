@@ -1,0 +1,7 @@
+.DS_Store
+build/
+*.1CD
+*.1cd
+.project
+.settings/
+DT-INF/
